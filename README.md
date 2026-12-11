@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/rutss-code/DSA-LEARNING/tree/master/0042-trapping-rain-water) |
+| [0509-fibonacci-number](https://github.com/rutss-code/DSA-LEARNING/tree/master/0509-fibonacci-number) |
 ## Stack
 |  |
 | ------- |
@@ -41,4 +42,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3163-string-compression-iii](https://github.com/rutss-code/DSA-LEARNING/tree/master/3163-string-compression-iii) |
+## Math
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/rutss-code/DSA-LEARNING/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/rutss-code/DSA-LEARNING/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/rutss-code/DSA-LEARNING/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
